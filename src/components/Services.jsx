@@ -6,25 +6,25 @@ const services = [
   {
     icon: Wrench,
     title: 'Mantenimiento Preventivo',
-    desc: '* Cambio de aceite, filtros, revisión general y más.',
+    desc: 'Cambio de aceite, filtros, revisión general y más.',
     tag: 'Popular',
   },
   {
     icon: Settings,
     title: 'Servicio de reparación de bombas',
-    desc: '* Limpieza , reparación y calibración de bombas de inyección a diésel.',
+    desc: 'Limpieza , reparación y calibración de bombas de inyección diésel.',
     tag: null,
   },
   {
     icon: Syringe,
     title: 'Servicio a inyectores',
-    desc: '* Limpieza, reparación y calibración de inyectores de diésel y gasolina.',
+    desc: 'Limpieza, reparación y calibración de inyectores de diésel y gasolina.',
     tag: null,
   },
   {
     icon: Fan,
     title: 'Servicio a turbo cargadores',
-    desc: '* Servicio de reparación y mantenimiento de turbo cargadores agricolas e industriales.',
+    desc: 'Servicio de reparación y mantenimiento de turbo cargadores agricolas e industriales.',
     tag: null,
   },
 ]

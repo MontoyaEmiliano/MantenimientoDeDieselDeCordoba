@@ -1,7 +1,7 @@
 .services {
   /* Celeste de los detalles de las tarjetas */
-  --service-accent: #7dd3fc;
-  --service-accent-dark: #38bdf8;
+  --service-accent: var(--sky);
+  --service-accent-dark: var(--sky-dark);
   position: relative;
   padding: 120px 0 100px;
   background: var(--blue-50);

@@ -4,6 +4,7 @@ import tallerImg from '../assets/taller.jpg'
 import './About.css'
 
 const reasons = [
+  'Personal altamente capacitado y con experiencia en el área de mantenimiento diésel',
   'Equipo de diagnóstico de última generación',
   'Refacciones originales y de calidad',
   'Garantía en todos los servicios realizados',
@@ -31,7 +32,7 @@ export default function About() {
 
           <p className="about__paragraph">
             Nuestro compromiso es garantizar
-            el máximo rendimiento y durabilidad de tu motor.
+            el máximo rendimiento y durabilidad de tu transporte.
           </p>
 
           <ul className="about__reasons">

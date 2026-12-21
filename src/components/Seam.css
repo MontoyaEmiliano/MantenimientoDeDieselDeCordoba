@@ -17,10 +17,10 @@
 
 .seam__edge {
   fill: none;
-  stroke: var(--accent);
+  stroke: var(--sky-dark);
   stroke-width: 2.5;
   stroke-linecap: round;
-  filter: drop-shadow(0 0 5px rgba(245, 158, 11, 0.6));
+  filter: drop-shadow(0 0 5px rgba(56, 189, 248, 0.6));
   opacity: 0.9;
 }
 

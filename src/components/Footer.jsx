@@ -26,7 +26,7 @@ export default function Footer() {
           <p className="footer__links-title">Navegación</p>
           <nav>
             {['Inicio','Servicios','Nosotros','Filosofía','Contacto'].map(l => (
-              <a key={l} href={`#${l.toLowerCase()}`} className="footer__link">{l}</a>
+              <a key={l} href={l === 'Filosofía' ? '#valores' : `#${l.toLowerCase()}`} className="footer__link">{l}</a>
             ))}
           </nav>
         </div>
@@ -35,7 +35,7 @@ export default function Footer() {
           <p className="footer__links-title">Contacto rápido</p>
           <p className="footer__contact-item">2383827577</p>
           <p className="footer__contact-item">mdiesel_tehuacan@live.com.mx</p>
-          <p className="footer__contact-item">Córdoba, Veracruz, México</p>
+          <p className="footer__contact-item">Tehuacán, Puebla, México</p>
         </div>
 
       </div>

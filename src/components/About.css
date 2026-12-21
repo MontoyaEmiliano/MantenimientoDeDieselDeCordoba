@@ -13,7 +13,7 @@
 }
 
 .about__paragraph {
-  font-size: 18px;
+  font-size: 21px;
   line-height: 1.8;
   color: var(--gray-600);
   margin-top: 24px;
@@ -31,7 +31,7 @@
   display: flex;
   align-items: center;
   gap: 12px;
-  font-size: 17px;
+  font-size: 20px;
   font-weight: 500;
   color: var(--gray-800);
 }
@@ -137,6 +137,8 @@
 }
 
 @media (max-width: 600px) {
+  .about__paragraph { font-size: 19px; }
+  .about__reason { font-size: 18px; }
   .about__img-badge { bottom: 10px; left: 10px; padding: 8px 12px; gap: 0; }
   .about__img-badge-num { font-size: 22px; }
   .about__img-badge-txt { font-size: 11px; line-height: 1.25; }

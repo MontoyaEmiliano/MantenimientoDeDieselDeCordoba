@@ -32,6 +32,10 @@
   --accent: #f59e0b;
   --accent-dark: #d97706;
 
+  /* Celeste para íconos y líneas diagonales */
+  --sky: #7dd3fc;
+  --sky-dark: #38bdf8;
+
   /* Azul de referencia (carpeta física) para las tarjetas de servicios */
   --blue-folder: #2e66b8;
   --blue-folder-dark: #23508f;
