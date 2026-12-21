@@ -35,7 +35,7 @@ export default function Footer() {
           <p className="footer__links-title">Contacto rápido</p>
           <p className="footer__contact-item">2383827577</p>
           <p className="footer__contact-item">mdiesel_tehuacan@live.com.mx</p>
-          <p className="footer__contact-item">Córdoba, Veracruz, México</p>
+          <p className="footer__contact-item">Tehuacán, Puebla, México</p>
         </div>
 
       </div>
