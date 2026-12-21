@@ -17,7 +17,7 @@ export default function Hero() {
 
       <div className="container hero__inner">
 
-        <img src={logoImg} alt="Mantenimiento Diesel de Córdoba" className="hero__logo-mark" />
+        <img src={logoImg} alt="Mantenimiento Diésel de Córdoba" className="hero__logo-mark" />
 
         {/* Badge */}
         <div className="hero__badge animate-fade-up">
@@ -29,14 +29,14 @@ export default function Hero() {
         <h1 className="hero__title animate-fade-up delay-1">
           MANTENIMIENTO
           <br />
-          <span className="hero__title-outline">DIESEL</span>
+          <span className="hero__title-outline">DIÉSEL</span>
           <br />
           DE CÓRDOBA
         </h1>
 
         {/* Subtitle */}
         <p className="hero__subtitle animate-fade-up delay-2">
-          Especialistas en reparación y mantenimiento de motores a diesel.
+          Especialistas en reparación y mantenimiento de motores a diésel.
           Más de <strong>25 años</strong> de experiencia garantizando el rendimiento de tu flotilla.
         </p>
 

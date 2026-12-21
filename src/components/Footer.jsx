@@ -12,7 +12,7 @@ export default function Footer() {
           <div className="footer__logo">
             <div className="footer__logo-icon"><img src={logoImg} alt="MDC Logo" className="footer__logo-img" /></div>
             <div>
-              <span className="footer__logo-main">DIESEL Córdoba</span>
+              <span className="footer__logo-main">DIÉSEL Córdoba</span>
               <span className="footer__logo-sub">Mantenimiento Especializado</span>
             </div>
           </div>
@@ -35,14 +35,14 @@ export default function Footer() {
           <p className="footer__links-title">Contacto rápido</p>
           <p className="footer__contact-item">2383827577</p>
           <p className="footer__contact-item">mdiesel_tehuacan@live.com.mx</p>
-          <p className="footer__contact-item">Tehuacán, Puebla, México</p>
+          <p className="footer__contact-item">Córdoba, Veracruz, México</p>
         </div>
 
       </div>
 
       <div className="footer__bottom">
         <div className="container footer__bottom-inner">
-          <span>© {year} Mantenimiento de Diesel de Córdoba. Todos los derechos reservados.</span>
+          <span>© {year} Mantenimiento de Diésel de Córdoba. Todos los derechos reservados.</span>
         </div>
       </div>
     </footer>

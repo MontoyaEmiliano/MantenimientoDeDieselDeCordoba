@@ -30,7 +30,7 @@ export default function Navbar() {
           <img src={logoImg} alt="MDC Logo" className="navbar__logo-img" />
           <div className="navbar__logo-text">
             <span className="navbar__logo-main">Mantenimiento</span>
-            <span className="navbar__logo-sub">Diesel de Córdoba</span>
+            <span className="navbar__logo-sub">Diésel de Córdoba</span>
           </div>
         </a>
 

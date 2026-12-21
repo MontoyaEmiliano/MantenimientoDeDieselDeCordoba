@@ -1,3 +1,13 @@
+/* Tipografía de los textos (estilo "Agrandir Tight" de Canva). Los títulos siguen en Barlow Condensed */
+@font-face {
+  font-family: 'Archivo';
+  src: url('https://cdn.jsdelivr.net/npm/@fontsource-variable/archivo@5.3.1/files/archivo-latin-wdth-normal.woff2') format('woff2');
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* ===== DESIGN TOKENS ===== */
 :root {
   --blue-900: #0d1f4a;
@@ -27,7 +37,7 @@
   --blue-folder-dark: #23508f;
 
   --font-display: 'Barlow Condensed', sans-serif;
-  --font-body: 'Barlow', sans-serif;
+  --font-body: 'Archivo', 'Barlow', sans-serif;
 
   --shadow-sm: 0 2px 8px rgba(10, 22, 40, 0.08);
   --shadow-md: 0 8px 32px rgba(10, 22, 40, 0.14);
@@ -56,6 +66,7 @@ html {
 
 body {
   font-family: var(--font-body);
+  font-stretch: 85%; /* ancho de la letra: menor = más angosta */
   color: var(--gray-800);
   background: var(--white);
   overflow-x: hidden;
@@ -76,7 +87,7 @@ section[id] {
 
 .section-label {
   font-family: var(--font-display);
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 700;
   letter-spacing: 0.2em;
   text-transform: uppercase;
@@ -97,7 +108,7 @@ section[id] {
 
 .section-title {
   font-family: var(--font-display);
-  font-size: clamp(36px, 5vw, 56px);
+  font-size: clamp(38px, 5.3vw, 60px);
   font-weight: 800;
   line-height: 1.05;
   color: var(--blue-900);

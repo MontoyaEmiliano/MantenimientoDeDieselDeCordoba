@@ -50,7 +50,7 @@ export default function Fleet() {
           <p className="fleet__lead">
             {/* ← Personaliza este texto */}
             Brindamos servicio especializado a una amplia variedad de vehículos
-            y maquinaria con motor diesel.
+            y maquinaria con motor diésel.
           </p>
         </div>
 

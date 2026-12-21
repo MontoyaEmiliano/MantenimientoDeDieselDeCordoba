@@ -6,25 +6,25 @@ const services = [
   {
     icon: Wrench,
     title: 'Mantenimiento Preventivo',
-    desc: 'Cambio de aceite, filtros, revisión general y más.',
+    desc: '* Cambio de aceite, filtros, revisión general y más.',
     tag: 'Popular',
   },
   {
     icon: Settings,
     title: 'Servicio de reparación de bombas',
-    desc: 'Limpieza , reparación y calibración de bombas de inyección diesel.',
+    desc: '* Limpieza , reparación y calibración de bombas de inyección a diésel.',
     tag: null,
   },
   {
     icon: Syringe,
     title: 'Servicio a inyectores',
-    desc: 'Limpieza, reparación y calibración de inyectores de diesel y gasolina.',
+    desc: '* Limpieza, reparación y calibración de inyectores de diésel y gasolina.',
     tag: null,
   },
   {
     icon: Fan,
     title: 'Servicio a turbo cargadores',
-    desc: 'Servicio de reparación y mantenimiento de turbo cargadores agricolas e industriales.',
+    desc: '* Servicio de reparación y mantenimiento de turbo cargadores agricolas e industriales.',
     tag: null,
   },
 ]
@@ -42,7 +42,7 @@ export default function Services() {
           <p className="services__lead">
             {/* ← Personaliza este párrafo */}
             Ofrecemos soluciones completas para el mantenimiento y reparación
-            de motores diesel, con tecnología y experiencia que garantizan resultados.
+            de motores diésel, con tecnología y experiencia que garantizan resultados.
           </p>
         </div>
 

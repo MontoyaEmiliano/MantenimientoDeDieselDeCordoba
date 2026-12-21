@@ -1,5 +1,6 @@
-import { CheckCircle, Wrench } from 'lucide-react'
+import { CheckCircle } from 'lucide-react'
 import Seam from './Seam'
+import tallerImg from '../assets/taller.jpg'
 import './About.css'
 
 const reasons = [
@@ -23,9 +24,9 @@ export default function About() {
           </h2>
 
           <p className="about__paragraph">
-            Mantenimiento Diesel de Córdoba es una empresa fundada con el
+            Mantenimiento Diésel de Córdoba es una empresa fundada con el
             objetivo de brindar servicios de alta calidad en el mantenimiento
-            y reparación de motores a diesel en la región de Tehuacán Puebla y alrededores.
+            y reparación de motores a diésel en la región de Tehuacán Puebla y alrededores.
           </p>
 
           <p className="about__paragraph">
@@ -44,14 +45,15 @@ export default function About() {
         </div>
 
         <div className="about__visual">
-          {/* ← Puedes reemplazar este placeholder con una imagen real */}
-          {/* <img src="/tu-imagen.jpg" alt="Taller" className="about__img" /> */}
-          <div className="about__img-placeholder">
-            <Wrench className="about__img-watermark" strokeWidth={1} />
-            <div className="about__img-overlay">
-              <span className="about__img-overlay-arrow">←</span>
-              Reemplaza este bloque con una foto real del taller
-            </div>
+          <div className="about__photo">
+            <img
+              src={tallerImg}
+              alt="Fachada del taller Mantenimiento Diésel de Córdoba en Tehuacán, Puebla"
+              className="about__img"
+              width="1288"
+              height="747"
+              loading="lazy"
+            />
             <div className="about__img-badge">
               <span className="about__img-badge-num">25 +</span>
               <span className="about__img-badge-txt">Años de<br />experiencia</span>

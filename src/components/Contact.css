@@ -13,7 +13,7 @@
 }
 
 .contact__lead {
-  font-size: 17px;
+  font-size: 19px;
   line-height: 1.7;
   color: var(--gray-600);
   margin-top: 20px;
@@ -61,7 +61,7 @@
 }
 
 .contact-card__label {
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -70,7 +70,7 @@
 }
 
 .contact-card__value {
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 500;
   color: var(--gray-800);
 }
@@ -107,7 +107,7 @@
   align-items: center;
   gap: 16px;
   color: var(--blue-400);
-  font-size: 14px;
+  font-size: 16px;
   text-align: center;
   padding: 24px;
   line-height: 1.6;
@@ -139,13 +139,13 @@
 .contact__whatsapp-title {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: 16px;
+  font-size: 18px;
   text-transform: uppercase;
   letter-spacing: 0.04em;
 }
 
 .contact__whatsapp-sub {
-  font-size: 13px;
+  font-size: 15px;
   opacity: 0.75;
   margin-top: 2px;
 }
@@ -159,4 +159,14 @@
 @media (max-width: 900px) {
   .contact__inner { grid-template-columns: 1fr; gap: 48px; }
   .contact { padding: 80px 0; }
+}
+
+/* Celulares: evita que correo y WhatsApp se salgan de su tarjeta */
+@media (max-width: 420px) {
+  .contact__inner { grid-template-columns: minmax(0, 1fr); }
+  .contact__whatsapp { gap: 14px; padding: 20px; }
+}
+
+@media (max-width: 360px) {
+  .contact-card__value { font-size: 15px; }
 }

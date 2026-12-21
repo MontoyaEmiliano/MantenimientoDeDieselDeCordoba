@@ -1,4 +1,7 @@
 .services {
+  /* Celeste de los detalles de las tarjetas */
+  --service-accent: #7dd3fc;
+  --service-accent-dark: #38bdf8;
   position: relative;
   padding: 120px 0 100px;
   background: var(--blue-50);
@@ -10,7 +13,7 @@
 }
 
 .services__lead {
-  font-size: 17px;
+  font-size: 19px;
   line-height: 1.75;
   color: var(--gray-600);
   margin-top: 20px;
@@ -40,7 +43,7 @@
   position: absolute;
   top: 0; left: 0; right: 0;
   height: 3px;
-  background: linear-gradient(90deg, var(--accent), rgba(245, 158, 11, 0.25));
+  background: linear-gradient(90deg, var(--service-accent), rgba(125, 211, 252, 0.25));
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 0.4s ease;
@@ -49,7 +52,7 @@
 .service-card:hover {
   transform: translateY(-6px);
   box-shadow: var(--shadow-md);
-  border-color: rgba(245, 158, 11, 0.4);
+  border-color: rgba(125, 211, 252, 0.6);
 }
 
 .service-card:hover::before {
@@ -60,38 +63,38 @@
   position: absolute;
   top: 16px; right: 16px;
   font-family: var(--font-display);
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.15em;
   text-transform: uppercase;
-  color: var(--accent);
-  background: rgba(245, 158, 11, 0.16);
-  border: 1px solid rgba(245, 158, 11, 0.35);
+  color: var(--blue-900);
+  background: var(--service-accent);
+  border: 1px solid var(--service-accent);
   padding: 4px 10px;
   border-radius: 100px;
 }
 
 .service-card__icon {
   width: 56px; height: 56px;
-  background: linear-gradient(145deg, var(--accent), var(--accent-dark));
+  background: linear-gradient(145deg, var(--service-accent), var(--service-accent-dark));
   border-radius: var(--radius-md);
   display: flex;
   align-items: center;
   justify-content: center;
-  color: white;
+  color: var(--blue-900);
   margin-bottom: 20px;
-  box-shadow: 0 8px 20px rgba(245, 158, 11, 0.35);
+  box-shadow: 0 8px 20px rgba(13, 31, 74, 0.3);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .service-card:hover .service-card__icon {
   transform: scale(1.08) rotate(-4deg);
-  box-shadow: 0 10px 26px rgba(245, 158, 11, 0.5);
+  box-shadow: 0 10px 26px rgba(13, 31, 74, 0.42);
 }
 
 .service-card__title {
   font-family: var(--font-display);
-  font-size: 20px;
+  font-size: 22px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.03em;
@@ -100,7 +103,7 @@
 }
 
 .service-card__desc {
-  font-size: 15px;
+  font-size: 17px;
   line-height: 1.65;
   color: rgba(255, 255, 255, 0.72);
   margin-bottom: 24px;

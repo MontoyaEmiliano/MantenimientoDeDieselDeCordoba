@@ -99,7 +99,7 @@ export default function Contact() {
             <div className="contact__whatsapp-icon">💬</div>
             <div>
               <p className="contact__whatsapp-title">¡Escríbenos por WhatsApp!</p>
-              <p className="contact__whatsapp-sub">Respuesta rápida garantizada</p>
+              <p className="contact__whatsapp-sub">Para una atención mas detallada</p>
             </div>
             <span className="contact__whatsapp-arrow">→</span>
           </a>
